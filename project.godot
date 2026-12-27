@@ -1,0 +1,31 @@
+config_version=5
+
+[application]
+config/name="Spatial Groove"
+config/icon="res://icon.png"
+run/main_scene="res://room.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+
+[rendering]
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.09, 0.07, 0.15, 1)
+
+[xr]
+openxr/enabled=false
+openxr/enabled.android=true
+openxr/reference_space=1
+openxr/extensions/hand_tracking=false
+openxr/extensions/spatial_container/enabled=false
+shaders/enabled=true
+
+
+
+
