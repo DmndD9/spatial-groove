@@ -1,5 +1,5 @@
 .godot/
-android/
+/android/
 Build/
 *.tmp
 ~*.dll*
@@ -8,3 +8,4 @@ Build/
 *.keystore
 *.jks
 export_credentials.cfg
+
